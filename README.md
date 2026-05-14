@@ -1,3 +1,5 @@
+Deployed app link: https://ewaaaaaaann-py-final-app-tb3rao.streamlit.app/
+
 # Matrix Transformation Classifier
 
 I built a small Streamlit app that classifies different transformations in a 12x12 grid. My goal was originally to train a model on the 64x64 interactive games of arc-agi-v3 but that proved to be too big of a task. I pivoted to this as my final project as a way to try something more realistic: training a machine learning model to classify transformations on a grid.
