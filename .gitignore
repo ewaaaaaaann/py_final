@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+.deps/
+.venv/
+venv/
+env/
+
+.streamlit-*.log
+*.log
+
+.env
+.env.*
+
+.DS_Store
+Thumbs.db
